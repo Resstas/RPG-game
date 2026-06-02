@@ -1,0 +1,40 @@
+{
+  "name": "rpg-game",
+  "version": "1.0.0",
+  "description": "RPG game with modern JavaScript tools and best practices",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist",
+    "lint": "eslint .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Resstas/RPG-game.git"
+  },
+  "keywords": [
+    "rpg",
+    "game",
+    "babel",
+    "eslint",
+    "javascript"
+  ],
+  "author": "resstas",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Resstas/RPG-game/issues"
+  },
+  "homepage": "https://github.com/Resstas/RPG-game#readme",
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7",
+    "@eslint/js": "^8.57.0",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-plugin-import": "^2.32.0"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
