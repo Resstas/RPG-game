@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1780426484348" clover="3.2.0">
-  <project timestamp="1780426484348" name="All files">
+<coverage generated="1780427585887" clover="3.2.0">
+  <project timestamp="1780427585887" name="All files">
     <metrics statements="36" coveredstatements="36" conditionals="10" coveredconditionals="8" methods="14" coveredmethods="14" elements="60" coveredelements="58" complexity="0" loc="36" ncloc="36" packages="1" files="9" classes="9"/>
     <file name="Arm.js" path="/Users/resstas/dz/RPG-game/src/js/weapon/Arm.js">
       <metrics statements="4" coveredstatements="4" conditionals="4" coveredconditionals="2" methods="3" coveredmethods="3"/>

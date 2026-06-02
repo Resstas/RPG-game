@@ -1,5 +1,7 @@
 import Player from './Player';
 import Bow from '../weapon/Bow';
+import Knife from '../weapon/Knife';
+import Arm from '../weapon/Arm';
 
 class Archer extends Player {
   constructor(position, name) {
@@ -10,6 +12,18 @@ class Archer extends Player {
     this.agility = 10;
     this.description = 'Лучник';
     this.weapon = new Bow();
+    this.weaponsQueue = [new Knife(), new Arm()];
+  }
+
+  getDamage(distance) {
+    if (distance > this.weapon.range) {
+      return 0;
+    }
+    const weaponDamage = this.weapon.getDamage();
+    const attackPlusWeapon = this.attack + weaponDamage;
+    const luckValue = this.getLuck();
+    const baseDamage = attackPlusWeapon * luckValue * distance;
+    return baseDamage / this.weapon.range;
   }
 }
 
