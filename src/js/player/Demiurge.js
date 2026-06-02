@@ -1,0 +1,16 @@
+import Mage from './Mage';
+import StormStaff from '../weapon/StormStaff';
+
+class Demiurge extends Mage {
+  constructor(position, name) {
+    super(position, name);
+    this.life = 80;
+    this.magic = 120;
+    this.attack = 6;
+    this.luck = 12;
+    this.description = 'Демиург';
+    this.weapon = new StormStaff();
+  }
+}
+
+export default Demiurge;
